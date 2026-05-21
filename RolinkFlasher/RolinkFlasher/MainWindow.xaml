@@ -1,0 +1,54 @@
+﻿<Window x:Class="X55Flasher.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:X55Flasher"
+        xmlns:v="clr-namespace:X55Flasher.Views"
+        mc:Ignorable="d"
+        Title="Rolink Flasher V1.1.0.0" Height="650" Width="800" Background="#CCD5F0" Loaded="Window_Loaded"
+        BorderBrush="Black" BorderThickness="2" WindowStartupLocation="CenterScreen" Closing="Window_Closing">
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+        <Menu>
+            <MenuItem Header="Settings" Command="{Binding EnterSettingsCommand}"/>
+            <MenuItem Header="License" Click="MenuItem_Click"/>
+        </Menu>
+        <StackPanel Grid.Row="1" Orientation="Vertical" Margin="20">
+            <TextBlock Text="Rolink Software Download" FontSize="20" Margin="5"/>
+            <DockPanel Margin="5">
+                <TextBlock Text="Download Method:" FontSize="20"/>
+                <TextBlock Text="{Binding DLMethod}" Background="{Binding DLMethodColor}" HorizontalAlignment="Left" FontSize="20"/>
+                <Button Content="Start All" Command="{Binding StartAllCommand}" Width="100" HorizontalAlignment="Right"/>
+            </DockPanel>
+            <DockPanel>
+                <TextBlock Text="Image Path" FontSize="20" Margin="5"/>
+                <TextBox Text="{Binding SWPath, Mode=OneWay}" FontSize="20" IsReadOnly="True" Margin="5"/>
+            </DockPanel>
+        </StackPanel>
+        <Grid Grid.Row="2" Margin="20">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+                <RowDefinition Height="auto"/>
+            </Grid.RowDefinitions>
+            <v:DLThreadView DataContext="{Binding DLThreadVM_1}"/>
+            <v:DLThreadView DataContext="{Binding DLThreadVM_2}" Grid.Row="1"/>
+            <v:DLThreadView DataContext="{Binding DLThreadVM_3}" Grid.Row="2"/>
+            <v:DLThreadView DataContext="{Binding DLThreadVM_4}" Grid.Row="3"/>
+            <v:DLThreadView DataContext="{Binding DLThreadVM_5}" Grid.Column="1"/>
+            <v:DLThreadView DataContext="{Binding DLThreadVM_6}" Grid.Row="1" Grid.Column="1"/>
+            <v:DLThreadView DataContext="{Binding DLThreadVM_7}" Grid.Row="2" Grid.Column="1"/>
+            <v:DLThreadView DataContext="{Binding DLThreadVM_8}" Grid.Row="3" Grid.Column="1"/>
+        </Grid>
+    </Grid>
+</Window>

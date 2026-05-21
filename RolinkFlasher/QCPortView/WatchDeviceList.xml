@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<WatchDeviceList xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <DeviceIDs>
+	<DeviceHardwareID HardwareID="VID_05C6&amp;PID_9008" />
+	<DeviceHardwareID HardwareID="VID_2CB7&amp;PID_0104" />
+	<DeviceHardwareID HardwareID="VID_341E&amp;PID_1101" />
+	<DeviceHardwareID HardwareID="VID_341E&amp;PID_1109" />
+	<DeviceHardwareID HardwareID="VID_05C6&amp;PID_901F" />
+	<DeviceHardwareID HardwareID="VID_05C6&amp;PID_9091" />
+	<DeviceHardwareID HardwareID="VID_05C6&amp;PID_90B8" />
+	<DeviceHardwareID HardwareID="VID_05C6&amp;PID_90DB" />
+	<DeviceHardwareID HardwareID="VID_05C6&amp;PID_9057" />
+	<DeviceHardwareID HardwareID="VID_05C6&amp;PID_9059" />
+	<DeviceHardwareID HardwareID="VID_05C6&amp;PID_902D" />
+	<DeviceHardwareID HardwareID="VID_05C6&amp;PID_A002" />
+	<DeviceHardwareID HardwareID="VID_05C6&amp;PID_A009" />
+	<DeviceHardwareID HardwareID="VID_1D9C&amp;PID_A012" />
+	<DeviceHardwareID HardwareID="VID_1D9C&amp;PID_A011" />
+	<DeviceHardwareID HardwareID="VID_1D9C&amp;PID_A019" />
+	<DeviceHardwareID HardwareID="VID_1D9C&amp;PID_A009" />
+  </DeviceIDs>
+</WatchDeviceList>

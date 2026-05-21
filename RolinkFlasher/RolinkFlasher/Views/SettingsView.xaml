@@ -1,0 +1,67 @@
+﻿<Window x:Class="X55Flasher.Views.SettingsView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:X55Flasher.Views"
+        xmlns:qf="clr-namespace:QFILNET;assembly=QFILNET"
+        xmlns:utility="clr-namespace:xPlus.Utility;assembly=Utility"
+        mc:Ignorable="d"
+        Title="Settings" Height="400" Width="600" Background="#CCD5F0" WindowStyle="ToolWindow" ResizeMode="NoResize"
+        WindowStartupLocation="CenterOwner" Name="wnd_settings" BorderBrush="Black" BorderThickness="2">
+    <Window.Resources>
+        <Style TargetType="TextBlock">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+        <Style TargetType="TextBox">
+            <Setter Property="FontSize" Value="18"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+        </Style>
+    </Window.Resources>
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="auto"/>
+        </Grid.RowDefinitions>
+        
+        <StackPanel>
+            <TextBlock Text="Image Path"/>
+            <DockPanel>
+                <Button Content="..." Command="{Binding SetSWPathCommand}" DockPanel.Dock="Right" Width="35" Margin="5"/>
+                <TextBox x:Name="tb_swPath" Text="{Binding SWPath}"/>
+            </DockPanel>
+            <StackPanel Orientation="Horizontal">
+                <!--<TextBlock Text="Download method"/>
+                <ComboBox ItemsSource="{Binding Path=DLMethod, Converter={utility:EnumToCollectionConverter}, Mode=OneTime}"
+                          SelectedValuePath="Value" Width="150" Margin="5" FontSize="18"
+                          DisplayMemberPath="Description"
+                          SelectedValue="{Binding DLMethod, UpdateSourceTrigger=PropertyChanged}"/>-->
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <CheckBox Content="Save Log" IsChecked="{Binding IsSaveLog, UpdateSourceTrigger=PropertyChanged}" FontSize="18"
+                          Margin="5" VerticalContentAlignment="Center"/>
+                <CheckBox Content="Auto Start" IsChecked="{Binding IsAutoStart, UpdateSourceTrigger=PropertyChanged}" FontSize="18"
+                          Margin="5" VerticalContentAlignment="Center"/>
+                <CheckBox Content="Reset After EDL" IsChecked="{Binding IsResetAfterEDL, UpdateSourceTrigger=PropertyChanged}" FontSize="18"
+                          Margin="5" VerticalContentAlignment="Center"/>
+                <CheckBox Content="Wait Reset" IsChecked="{Binding IsWaitReset, UpdateSourceTrigger=PropertyChanged}" FontSize="18"
+                          Margin="5" VerticalContentAlignment="Center"/>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal">
+                <CheckBox Content="Backup Partition" IsChecked="{Binding IsBackupPartition, UpdateSourceTrigger=PropertyChanged}" FontSize="18"
+                          Margin="5" VerticalAlignment="Center"/>
+            </StackPanel>
+            <Button Content="Clear Port Bindings" Command="{Binding ClearPortBindingCommand}" FontSize="18" Width="250" Margin="5" HorizontalAlignment="Left"/>
+        </StackPanel>
+        <StackPanel VerticalAlignment="Bottom" Orientation="Horizontal" Grid.Row="2" HorizontalAlignment="Right">
+            <Button Content="Apply" Command="{Binding ConfirmCommand}" CommandParameter="{Binding ElementName=wnd_settings}" 
+                    FontSize="20" Width="100" Margin="5" Padding="5"/>
+            <Button Content="Cancel" Command="{Binding CancelCommand}" CommandParameter="{Binding ElementName=wnd_settings}"
+                    FontSize="20" Width="100" Margin="5" Padding="5"/>
+        </StackPanel>
+    </Grid>
+</Window>

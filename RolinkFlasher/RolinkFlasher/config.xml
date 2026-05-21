@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+	<SWPath>D:\Rolink\Projects\SD3200\SW\SD3200SV0.0.8_FACTORY</SWPath>
+	<DLMethod>FullErase</DLMethod>
+	<StorageType>emmc</StorageType>
+	<SaveLog>true</SaveLog>
+	<IsBackupPartition>true</IsBackupPartition>
+	<UseADBSwitch>false</UseADBSwitch>
+	<SwitchEDLMethod>Normal</SwitchEDLMethod>
+	<IsAutoStart>false</IsAutoStart>
+	<IsResetAfterEDL>true</IsResetAfterEDL>
+	<IsWaitReset>true</IsWaitReset>
+	<EraseRawXmlName>rawprogram_unsparse0.xml</EraseRawXmlName>
+	<UpdateRawXmlName>rawprogram_upgrade.xml</UpdateRawXmlName>
+	<PortMap>
+	</PortMap>
+</Config>
